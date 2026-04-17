@@ -1,4 +1,4 @@
-namespace FinanZen.Web.Models
+﻿namespace FinanZen.Web.Models
 {
     public class ErrorViewModel
     {
