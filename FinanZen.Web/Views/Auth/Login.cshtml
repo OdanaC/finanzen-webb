@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Iniciar sesión";
+}
+
+<h2>Iniciar sesión</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div class="text-danger">@ViewBag.Error</div>
+}
+
+<form asp-action="Login" method="post">
+    <div>
+        <label>Correo</label>
+        <input type="email" name="email" class="form-control" />
+    </div>
+
+    <div>
+        <label>Contraseña</label>
+        <input type="password" name="password" class="form-control" />
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-primary">Ingresar</button>
+</form>
