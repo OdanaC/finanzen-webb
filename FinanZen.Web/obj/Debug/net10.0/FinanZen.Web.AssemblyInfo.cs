@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinanZen.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec53efbd174c9af6ee49535fd1dea1ca96ca2c2f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f88844e68fe8fbc2512ebe5b04c19cc8468bdcc")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinanZen.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinanZen.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="FinanZen.Tests/FinanZen.Tests.csproj" Id="a4273c2e-c442-40bc-9407-f37c83a06de1" />
   <Project Path="FinanZen.Web/FinanZen.Web.csproj" />
 </Solution>

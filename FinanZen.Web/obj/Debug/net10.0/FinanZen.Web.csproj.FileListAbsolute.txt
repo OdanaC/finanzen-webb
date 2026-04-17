@@ -223,4 +223,3 @@ C:\Users\PC\source\repos\FinanZen\FinanZen.Web\obj\Debug\net10.0\refint\FinanZen
 C:\Users\PC\source\repos\FinanZen\FinanZen.Web\obj\Debug\net10.0\FinanZen.Web.pdb
 C:\Users\PC\source\repos\FinanZen\FinanZen.Web\obj\Debug\net10.0\FinanZen.Web.genruntimeconfig.cache
 C:\Users\PC\source\repos\FinanZen\FinanZen.Web\obj\Debug\net10.0\ref\FinanZen.Web.dll
-C:\Users\PC\source\repos\FinanZen\FinanZen.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
