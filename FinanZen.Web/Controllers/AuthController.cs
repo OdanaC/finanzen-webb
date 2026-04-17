@@ -40,5 +40,31 @@ namespace FinanZen.Web.Controllers
             var users = _context.Users.ToList();
             return View(users);
         }
+
+        [HttpGet]
+        public IActionResult Login()
+        {
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Login(string email, string password)
+        {
+            if (string.IsNullOrWhiteSpace(email) || string.IsNullOrWhiteSpace(password))
+            {
+                ViewBag.Error = "El correo y la contraseña son obligatorios";
+                return View();
+            }
+
+            var user = _context.Users.FirstOrDefault(u => u.Email == email && u.Password == password);
+
+            if (user == null)
+            {
+                ViewBag.Error = "Credenciales incorrectas";
+                return View();
+            }
+
+            return RedirectToAction("Index", "Home");
+        }
     }
 }
